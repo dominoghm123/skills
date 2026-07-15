@@ -18,6 +18,7 @@ npx skills add dominoghm123/dailyskills
 npx skills add dominoghm123/dailyskills --skill career-pivot-resume
 npx skills add dominoghm123/dailyskills --skill ielts-writing-tutor
 npx skills add dominoghm123/dailyskills --skill project-abroad-helper
+npx skills add dominoghm123/dailyskills --skill life-coach-mode
 npx skills add dominoghm123/dailyskills --skill bosszp
 ```
 
@@ -27,8 +28,8 @@ Skills activate automatically when you describe your task — no commands needed
 
 | Agent | Syntax |
 |---|---|
-| Claude Code | `/career-pivot-resume` · `/ielts-writing-tutor` · `/project-abroad-helper` · `/bosszp` |
-| Cursor | `@career-pivot-resume` · `@ielts-writing-tutor` · `@project-abroad-helper` · `@bosszp` |
+| Claude Code | `/career-pivot-resume` · `/ielts-writing-tutor` · `/project-abroad-helper` · `/life-coach-mode` · `/bosszp` |
+| Cursor | `@career-pivot-resume` · `@ielts-writing-tutor` · `@project-abroad-helper` · `@life-coach-mode` · `@bosszp` |
 | Other agents | Refer to your agent's skill invocation docs |
 
 ---
@@ -192,6 +193,36 @@ Claude: Here are 4 options that fit your profile:
 
 ---
 
+## life-coach-mode
+
+Evidence-based hard-mode coaching for Career / Income MVP and Life System MVP execution. It keeps local Lifecoach records aligned with weekly reviews, weekly plans, action ledgers, and feedback ledgers.
+
+**Auto-triggers on:** `/life coach mode`, Career / Income MVP, Life System MVP, 周复盘, 周计划, weekly review, weekly plan, 24-72 hour MVP action, external feedback, action ledger, feedback ledger
+
+### Workflow
+
+```
+Read records → Identify mode → Evidence split → MVP action or weekly review → Update records
+```
+
+| Mode | What happens |
+|---|---|
+| A — Career / Income MVP | Compresses career, content, outreach, applications, offers, and market validation into the smallest action that can produce external feedback |
+| B — Life System MVP | Turns sleep, energy, money, schedule, attention, and environment issues into small observable experiments |
+| Weekly Review | Consolidates local evidence into `Updates/weekly-reviews/YYYY-MM-DD-weekly-review.md` |
+| Weekly Plan | Creates or updates `Plans/weekly-plans/YYYY-MM-DD-to-YYYY-MM-DD-weekly-plan.md` with one hard P0 |
+
+### What you get
+
+| Deliverable | What it is |
+|---|---|
+| Action Card | One 24-72 hour MVP action with validation signal and evidence to capture |
+| Weekly Review | Chinese Sunday review with Confirmed / Interpretation / Open Question split |
+| Weekly Plan | Chinese Monday-Sunday plan with P0/P1/P2, maintenance, and Sunday review questions |
+| Record Updates | Edits to action ledgers, feedback ledgers, opportunity pipeline, weekly reviews, and weekly plans |
+
+---
+
 ## bosszp
 
 Boss直聘 outreach automation skill for real production batches via an existing Chrome CDP session.
@@ -242,6 +273,7 @@ npx skills add dominoghm123/dailyskills
 npx skills add dominoghm123/dailyskills --skill career-pivot-resume
 npx skills add dominoghm123/dailyskills --skill ielts-writing-tutor
 npx skills add dominoghm123/dailyskills --skill project-abroad-helper
+npx skills add dominoghm123/dailyskills --skill life-coach-mode
 npx skills add dominoghm123/dailyskills --skill bosszp
 ```
 
@@ -251,8 +283,8 @@ npx skills add dominoghm123/dailyskills --skill bosszp
 
 | Agent | 调用方式 |
 |---|---|
-| Claude Code | `/career-pivot-resume` · `/ielts-writing-tutor` · `/project-abroad-helper` · `/bosszp` |
-| Cursor | `@career-pivot-resume` · `@ielts-writing-tutor` · `@project-abroad-helper` · `@bosszp` |
+| Claude Code | `/career-pivot-resume` · `/ielts-writing-tutor` · `/project-abroad-helper` · `/life-coach-mode` · `/bosszp` |
+| Cursor | `@career-pivot-resume` · `@ielts-writing-tutor` · `@project-abroad-helper` · `@life-coach-mode` · `@bosszp` |
 | 其他 Agent | 参考对应 Agent 的技能调用文档 |
 
 ---
@@ -414,6 +446,36 @@ Claude：以下 4 个方向符合你的情况：
 | 申请文书 | SOP、CV、动机信、教授套磁邮件 |
 | 申请追踪 | 跨 session 记录状态、截止日期、材料进度 |
 | Deadline 提醒 | 30 天内截止自动在对话开头提醒 |
+
+---
+
+## life-coach-mode（Lifecoach 硬模式）
+
+基于证据的 Career / Income MVP 与 Life System MVP 硬模式教练。它会读取本地 Lifecoach 记录，把行动压缩成可验证的 24-72 小时 MVP，并把结果回流到周复盘、周计划、行动台账和反馈台账。
+
+**自动触发条件：** `/life coach mode`、Career / Income MVP、Life System MVP、周复盘、周计划、weekly review、weekly plan、24-72 小时 MVP action、外部反馈、行动台账、反馈台账
+
+### 工作流程
+
+```
+读取本地记录 → 判断模式 → 证据分层 → 行动卡或周复盘 → 更新记录
+```
+
+| 模式 | 内容 |
+|---|---|
+| A — Career / Income MVP | 把职业、收入、内容、外联、申请、offer、市场验证压缩成最小可验证行动 |
+| B — Life System MVP | 把睡眠、精力、金钱、日程、注意力和环境问题变成小型可观察实验 |
+| 周复盘 | 汇总本地证据到 `Updates/weekly-reviews/YYYY-MM-DD-weekly-review.md` |
+| 周计划 | 创建或更新 `Plans/weekly-plans/YYYY-MM-DD-to-YYYY-MM-DD-weekly-plan.md`，并保留一个硬 P0 |
+
+### 你会得到什么
+
+| 交付物 | 内容说明 |
+|---|---|
+| 行动卡 | 一个 24-72 小时 MVP 行动，包含验证信号和需要记录的证据 |
+| 周复盘 | 中文周日复盘，区分 Confirmed / Interpretation / Open Question |
+| 周计划 | 中文周一至周日计划，包含 P0/P1/P2、维护事项和周日复盘问题 |
+| 记录更新 | 更新行动台账、反馈台账、机会管道、周复盘和周计划 |
 
 ---
 

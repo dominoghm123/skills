@@ -1,0 +1,4 @@
+interface:
+  display_name: "Life Coach Mode"
+  short_description: "Run weekly Lifecoach reviews/plans and 24-72h Career/Income or Life System MVP actions."
+  default_prompt: "/life coach mode"
